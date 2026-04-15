@@ -1,0 +1,7 @@
+1. Instala dependencias: pip install -r app/requirements.txt
+2. Ejecuta la aplicación: streamlit run app/main.py
+3. Haz capturas reales de login, inicio, panel de cantera y análisis del juvenil.
+4. Sube la carpeta app a GitHub.
+5. Despliega en Streamlit Cloud.
+6. Añade enlace y capturas al Word informe.docx.
+7. Exporta el Word a PDF para la entrega final.

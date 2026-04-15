@@ -1,0 +1,38 @@
+{
+  "actualizado": "2026-04-15 09:30",
+  "proximo_partido": {
+    "equipo": "Juvenil C.D. Pozoblanco",
+    "rival": "Atlético Villanueva",
+    "fecha": "2026-04-20",
+    "hora": "18:00",
+    "campo": "Ciudad Deportiva Pozoblanco"
+  },
+  "avisos": [
+    {
+      "tipo": "Entrenamiento",
+      "mensaje": "Sesión del jueves centrada en presión tras pérdida."
+    },
+    {
+      "tipo": "Competición",
+      "mensaje": "El rival llega con 3 victorias en los últimos 4 partidos."
+    }
+  ],
+  "clasificacion_resumida": [
+    {
+      "equipo": "Peñarroya",
+      "puntos": 45
+    },
+    {
+      "equipo": "Juvenil C.D. Pozoblanco",
+      "puntos": 38
+    },
+    {
+      "equipo": "Villafranca",
+      "puntos": 37
+    },
+    {
+      "equipo": "Montoro",
+      "puntos": 34
+    }
+  ]
+}
